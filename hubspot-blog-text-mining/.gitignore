@@ -1,0 +1,9 @@
+data/*
+!data/README.md
+!data/labelled_sentences.csv
+projectHTMLs/
+*.html
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
