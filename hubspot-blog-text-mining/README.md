@@ -21,7 +21,6 @@ An end-to-end text-analytics project in Python: scrape ~8,000 articles from the 
 - **Sentiment classification:** the labelled sample is imbalanced (after de-duplication: 1,191 neutral, 642 positive, 162 negative). The best test accuracy across models is about **0.60**, which is roughly what always predicting "neutral" gives (~0.60). Several models reach ~0.999 train accuracy, i.e. they overfit. Balancing the classes lowered accuracy (0.35–0.50) because the test sets are small. Treat this notebook as a model-comparison exercise, not a usable sentiment model; more labelled data and a better labelling protocol would be the next step.
 - **Clustering:** K-means with k = 5 gives one dominant cluster (~4,300 articles) and four smaller ones; clusters are interpreted by sampling articles and counting top nouns/terms.
 - **Topics:** with 2 LDA topics the main split is content/social-media/email marketing vocabulary versus the remainder; more topics would be needed for finer themes. The number of clusters/topics was chosen by hand, not by a metric.
-- Figures above are from my original full run of the notebooks; outputs are cleared in this repository, so a fresh run will give slightly different numbers (especially the clustering and topics, which depend on the scraped articles).
 
 ## Run it
 
